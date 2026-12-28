@@ -1,41 +1,105 @@
-doc "Awesome Name" {
+doc "Awesome Ukraine Travel" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
+    custom("Awesome Travel", "https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg", "https://github.com/awelist/awesome-travel"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of resources for traveling and cultural research in Ukraine, covering official state portals, national rail networks, cultural heritage guides, and diplomatic travel advisories.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | Ukraine is a resilient Eastern European destination featuring rich cultural heritage, historic architectural monuments, vibrant urban centers, and extensive natural river valleys. This list is intended for cultural researchers, heritage historians, independent travelers, and documentary explorers.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
+  section "Official & Planning" {
+    | Essential official government portals, cultural heritage archives, digital state services, and weather tracking.
     |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+    | - [Ukraine.ua (Official Website of Ukraine)](https://ukraine.ua/) - Official state portal managed by the Ministry of Foreign Affairs featuring culture, history, resilient communities, and digital resources.
+    | - [State Agency for Tourism Development of Ukraine (SATD)](https://www.tourism.gov.ua/) - Official government agency promoting cultural heritage, architectural preservation, and regional tourism standards.
+    | - [Diia (State Portal of Ukraine)](https://diia.gov.ua/) - Official digital government platform showcasing Ukraine's e-governance infrastructure and digital identification systems.
+    | - [Ukrainian Hydrometeorological Center](https://meteo.gov.ua/) - Official national weather service providing meteorological forecasts, climate data, and environmental tracking.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
+  section "Transportation & Rail" {
+    | Navigating national railway networks, intercity electric trains, and transit planning.
+    |
+    | - [Ukrzaliznytsia (Ukrainian Railways - UZ)](https://www.uz.gov.ua/en/) - National passenger railway operator managing Intercity+ high-speed electric trains and intercity routes connecting Kyiv with regional hubs.
+    | - [Kyivpastrans (Kyiv Public Transit)](https://kpt.kyiv.ua/) - Official municipal transport operator managing Kyiv's metro lines, trams, trolleybuses, and urban funicular.
+  }
+
+  section "Destinations & Cultural Heritage" {
+    section "Kyiv & Central Region" {
+      | - [Visit Kyiv (Official City Portal)](https://kyivcity.gov.ua/) - Official municipal guide for exploring Kyiv's UNESCO-listed heritage sites, including Saint Sophia Cathedral and the Kyiv-Pechersk Lavra.
+      | - [Ministry of Culture and Information Policy - Heritage Protection](https://mcip.gov.ua/) - Official government portal managing national museums, historical reserves, and architectural landmarks.
+    }
+
+    section "Lviv & Western Region" {
+      | - [Lviv City Portal (Lviv.travel)](https://lviv.travel/) - Official municipal visitor guide for exploring Lviv's UNESCO-listed medieval Old Town, historic coffee culture, and architectural monuments.
+    }
+
+    section "Odesa & Black Sea Coast" {
+      | - [Odesa City Official Portal](https://omr.gov.ua/en/) - Official municipal portal for Odesa's historic 19th-century architecture, Potemkin Stairs, and Black Sea cultural heritage.
     }
   }
 
+  section "Safety & Diplomatic Advisories" {
+    | Important consular warnings, emergency contact networks, and travel advisory resources.
+    |
+    | - [Ministry of Foreign Affairs of Ukraine - Travel Advice](https://mfa.gov.ua/) - Official consular portal providing entry regulations, border crossing updates, and diplomatic mission directories.
+    | - [State Emergency Service of Ukraine (SESU)](https://www.dsns.gov.ua/) - National emergency response agency operating civil protection, rescue services, and public safety alerts.
+  }
+
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [awesome-travel](https://github.com/awelist/awesome-travel)
+    | - [awesome-argentina-travel](https://github.com/awelist/awesome-argentina-travel)
+    | - [awesome-australia-travel](https://github.com/awelist/awesome-australia-travel)
+    | - [awesome-brazil-travel](https://github.com/awelist/awesome-brazil-travel)
+    | - [awesome-chile-travel](https://github.com/awelist/awesome-chile-travel)
+    | - [awesome-china-travel](https://github.com/awelist/awesome-china-travel)
+    | - [awesome-costa-rica-travel](https://github.com/awelist/awesome-costa-rica-travel)
+    | - [awesome-croatia-travel](https://github.com/awelist/awesome-croatia-travel)
+    | - [awesome-czech-republic-travel](https://github.com/awelist/awesome-czech-republic-travel)
+    | - [awesome-denmark-travel](https://github.com/awelist/awesome-denmark-travel)
+    | - [awesome-egypt-travel](https://github.com/awelist/awesome-egypt-travel)
+    | - [awesome-finland-travel](https://github.com/awelist/awesome-finland-travel)
+    | - [awesome-france-travel](https://github.com/awelist/awesome-france-travel)
+    | - [awesome-germany-travel](https://github.com/awelist/awesome-germany-travel)
+    | - [awesome-greece-travel](https://github.com/awelist/awesome-greece-travel)
+    | - [awesome-hungary-travel](https://github.com/awelist/awesome-hungary-travel)
+    | - [awesome-iceland-travel](https://github.com/awelist/awesome-iceland-travel)
+    | - [awesome-india-travel](https://github.com/awelist/awesome-india-travel)
+    | - [awesome-indonesia-travel](https://github.com/awelist/awesome-indonesia-travel)
+    | - [awesome-ireland-travel](https://github.com/awelist/awesome-ireland-travel)
+    | - [awesome-italy-travel](https://github.com/awelist/awesome-italy-travel)
+    | - [awesome-japan-travel](https://github.com/awelist/awesome-japan-travel)
+    | - [awesome-kenya-travel](https://github.com/awelist/awesome-kenya-travel)
+    | - [awesome-malaysia-travel](https://github.com/awelist/awesome-malaysia-travel)
+    | - [awesome-mexico-travel](https://github.com/awelist/awesome-mexico-travel)
+    | - [awesome-morocco-travel](https://github.com/awelist/awesome-morocco-travel)
+    | - [awesome-netherlands-travel](https://github.com/awelist/awesome-netherlands-travel)
+    | - [awesome-new-zealand-travel](https://github.com/awelist/awesome-new-zealand-travel)
+    | - [awesome-norway-travel](https://github.com/awelist/awesome-norway-travel)
+    | - [awesome-peru-travel](https://github.com/awelist/awesome-peru-travel)
+    | - [awesome-philippines-travel](https://github.com/awelist/awesome-philippines-travel)
+    | - [awesome-poland-travel](https://github.com/awelist/awesome-poland-travel)
+    | - [awesome-portugal-travel](https://github.com/awelist/awesome-portugal-travel)
+    | - [awesome-romania-travel](https://github.com/awelist/awesome-romania-travel)
+    | - [awesome-serbia-travel](https://github.com/awelist/awesome-serbia-travel)
+    | - [awesome-singapore-travel](https://github.com/awelist/awesome-singapore-travel)
+    | - [awesome-south-africa-travel](https://github.com/awelist/awesome-south-africa-travel)
+    | - [awesome-south-korea-travel](https://github.com/awelist/awesome-south-korea-travel)
+    | - [awesome-spain-travel](https://github.com/awelist/awesome-spain-travel)
+    | - [awesome-sweden-travel](https://github.com/awelist/awesome-sweden-travel)
+    | - [awesome-switzerland-travel](https://github.com/awelist/awesome-switzerland-travel)
+    | - [awesome-thailand-travel](https://github.com/awelist/awesome-thailand-travel)
+    | - [awesome-turkey-travel](https://github.com/awelist/awesome-turkey-travel)
+    | - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
   }
 
   section "Contribute" {
@@ -46,16 +110,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
